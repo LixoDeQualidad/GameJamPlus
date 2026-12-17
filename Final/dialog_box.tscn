@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://b7mrbepuiu7vr"]
+
+[ext_resource type="Script" uid="uid://c2nj41pwb6ap5" path="res://Final/dialog_box.gd" id="1"]
+[ext_resource type="FontFile" uid="uid://d35ga6nwbo7eo" path="res://retro-gaming/Retro Gaming.ttf" id="2_0e1ww"]
+
+[node name="DialogBox" type="CanvasLayer" unique_id=1358968193]
+script = ExtResource("1")
+
+[node name="Panel" type="Panel" parent="." unique_id=1967533754]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 41.0
+offset_top = -172.0
+offset_right = -39.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Icone" type="TextureRect" parent="Panel" unique_id=260057581]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -136.0
+offset_right = 161.0
+offset_bottom = 24.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="Panel" unique_id=1922033713]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 12.0
+offset_right = -45.0
+offset_bottom = -28.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_0e1ww")
+theme_override_font_sizes/font_size = 24
+autowrap_mode = 3
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Panel" unique_id=872238458]

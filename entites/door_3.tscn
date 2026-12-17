@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://rnkpauphbsal"]
+
+[ext_resource type="Script" uid="uid://djv5ljy017nkv" path="res://Scripts/door_3.gd" id="1_74csw"]
+[ext_resource type="AudioStream" uid="uid://c0tw8aiw2ah27" path="res://audios/KnotDoor.mp3" id="1_tek1k"]
+[ext_resource type="Texture2D" uid="uid://cfptmuylyfnwe" path="res://Sprites/Originais/peep-hole-girl.png" id="2_74csw"]
+[ext_resource type="AudioStream" uid="uid://u5qhvdxyevib" path="res://audios/voz-namorada.mp3" id="3_ujx03"]
+[ext_resource type="Texture2D" uid="uid://dedsadlr4lbmq" path="res://Sprites/Sprout Lands - Sprites - Basic pack/Sprout Lands - Sprites - Basic pack/Tilesets/DoorClosed.png" id="4_i7ond"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7seat"]
+size = Vector2(16, 15)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_y6714"]
+radius = 18.0
+
+[node name="Door_3" type="Area2D" unique_id=864228069]
+script = ExtResource("1_74csw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=95697898]
+position = Vector2(8, 6.5)
+shape = SubResource("RectangleShape2D_7seat")
+
+[node name="KnockSound" type="AudioStreamPlayer2D" parent="." unique_id=1160650466]
+stream = ExtResource("1_tek1k")
+
+[node name="KnockTimer" type="Timer" parent="." unique_id=703350027]
+
+[node name="InteractionArea" type="Area2D" parent="." unique_id=1368634009]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=49945535]
+position = Vector2(8, 8)
+shape = SubResource("CircleShape2D_y6714")
+debug_color = Color(1, 1, 1, 0.12941177)
+
+[node name="PeepholeUI" type="CanvasLayer" parent="." unique_id=1705417079]
+
+[node name="PeepHoleGirl" type="Sprite2D" parent="PeepholeUI" unique_id=1335468885]
+visible = false
+position = Vector2(577.50006, 326.00003)
+scale = Vector2(0.5984375, 0.6000001)
+texture = ExtResource("2_74csw")
+
+[node name="Panel" type="Panel" parent="PeepholeUI" unique_id=891733945]
+offset_left = 24.0
+offset_top = 514.0
+offset_right = 779.0
+offset_bottom = 648.0
+
+[node name="Label" type="Label" parent="PeepholeUI/Panel" unique_id=850377896]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 16.0
+offset_right = 53.0
+offset_bottom = 42.0
+theme_override_font_sizes/font_size = 18
+text = "qqq"
+
+[node name="TalkSound" type="AudioStreamPlayer2D" parent="PeepholeUI" unique_id=98203313]
+stream = ExtResource("3_ujx03")
+
+[node name="DoorSprite" type="Sprite2D" parent="." unique_id=530441134]
+position = Vector2(8, 6)
+texture = ExtResource("4_i7ond")

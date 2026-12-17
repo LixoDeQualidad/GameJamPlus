@@ -1,0 +1,185 @@
+[gd_scene format=3 uid="uid://bf6gkwf8xost1"]
+
+[ext_resource type="Script" uid="uid://c5qrukr7fd1sw" path="res://Scripts/Npcs/npc_ela_2.gd" id="1_w7tus"]
+[ext_resource type="Script" uid="uid://bxf3ysyw521en" path="res://Scripts/dialog_line.gd" id="2_goclt"]
+[ext_resource type="Texture2D" uid="uid://cibjfyhfkso8s" path="res://Sprites/Originais/guirl_idle_front.png" id="2_hq143"]
+[ext_resource type="AudioStream" uid="uid://cugfhdb0wjwwq" path="res://audios/voz-protagonista2.mp3" id="3_g5we0"]
+[ext_resource type="Texture2D" uid="uid://bakqo4pnhhrwt" path="res://Sprites/Originais/guirl_front_walk.png" id="3_vj5ja"]
+[ext_resource type="AudioStream" uid="uid://u5qhvdxyevib" path="res://audios/voz-namorada.mp3" id="4_bygyq"]
+
+[sub_resource type="Resource" id="Resource_3bu66"]
+script = ExtResource("2_goclt")
+text = "Você lembra da chuva de meteoros?"
+voice_sound = ExtResource("3_g5we0")
+metadata/_custom_type_script = "uid://bxf3ysyw521en"
+
+[sub_resource type="Resource" id="Resource_b2ofn"]
+script = ExtResource("2_goclt")
+text = "Lembro."
+voice_sound = ExtResource("4_bygyq")
+metadata/_custom_type_script = "uid://bxf3ysyw521en"
+
+[sub_resource type="Resource" id="Resource_tl0fv"]
+script = ExtResource("2_goclt")
+text = "Faltam dois dias…"
+voice_sound = ExtResource("3_g5we0")
+metadata/_custom_type_script = "uid://bxf3ysyw521en"
+
+[sub_resource type="Resource" id="Resource_eud86"]
+script = ExtResource("2_goclt")
+text = "Vamos juntos assistir, né?"
+voice_sound = ExtResource("3_g5we0")
+metadata/_custom_type_script = "uid://bxf3ysyw521en"
+
+[sub_resource type="Resource" id="Resource_0t0q1"]
+script = ExtResource("2_goclt")
+text = "..."
+metadata/_custom_type_script = "uid://bxf3ysyw521en"
+
+[sub_resource type="Resource" id="Resource_noj2q"]
+script = ExtResource("2_goclt")
+text = "Claro."
+voice_sound = ExtResource("4_bygyq")
+metadata/_custom_type_script = "uid://bxf3ysyw521en"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0h3fy"]
+atlas = ExtResource("2_hq143")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dpt16"]
+atlas = ExtResource("2_hq143")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i4uxo"]
+atlas = ExtResource("2_hq143")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fu226"]
+atlas = ExtResource("2_hq143")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2efpo"]
+atlas = ExtResource("2_hq143")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v7cpc"]
+atlas = ExtResource("3_vj5ja")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_igouf"]
+atlas = ExtResource("3_vj5ja")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4d2jl"]
+atlas = ExtResource("3_vj5ja")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i7enf"]
+atlas = ExtResource("3_vj5ja")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qwj3i"]
+atlas = ExtResource("3_vj5ja")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ima2j"]
+atlas = ExtResource("3_vj5ja")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_goclt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0h3fy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dpt16")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i4uxo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fu226")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2efpo")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v7cpc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_igouf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4d2jl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i7enf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qwj3i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ima2j")
+}],
+"loop": 1,
+"name": &"walk_front",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v7cpc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_igouf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4d2jl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i7enf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qwj3i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ima2j")
+}],
+"loop": 1,
+"name": &"walk_side",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g5we0"]
+size = Vector2(10, 19.5)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bygyq"]
+radius = 14.0
+
+[node name="NpcEla3" type="Area2D" unique_id=274420638]
+script = ExtResource("1_w7tus")
+dialogue_lines = Array[ExtResource("2_goclt")]([SubResource("Resource_3bu66"), SubResource("Resource_b2ofn"), SubResource("Resource_tl0fv"), SubResource("Resource_eud86"), SubResource("Resource_0t0q1"), SubResource("Resource_noj2q")])
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=690252468]
+position = Vector2(0, 0.24999967)
+scale = Vector2(0.63671875, 0.640625)
+sprite_frames = SubResource("SpriteFrames_goclt")
+animation = &"walk_side"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1388533106]
+position = Vector2(0, 0.75)
+shape = SubResource("RectangleShape2D_g5we0")
+
+[node name="InteractionArea" type="Area2D" parent="." unique_id=1746403529]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=1084341388]
+shape = SubResource("CircleShape2D_bygyq")
+debug_color = Color(1, 1, 1, 0.41960785)
+
+[connection signal="body_entered" from="InteractionArea" to="." method="_on_body_entered"]
+[connection signal="body_exited" from="InteractionArea" to="." method="_on_body_exited"]

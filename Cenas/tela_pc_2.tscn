@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://drfce0lmlvil3"]
+
+[ext_resource type="Script" uid="uid://h785i7qe74mq" path="res://Scripts/tela_pc2.gd" id="1_b5pdf"]
+[ext_resource type="VideoStream" uid="uid://d3hpokylcwfok" path="res://Sprites/Originais/wppVdo.ogv" id="2_rmfc2"]
+[ext_resource type="Texture2D" uid="uid://dsd6vnxspkfax" path="res://Sprites/Originais/pixil-logo-food.png" id="3_gofy4"]
+[ext_resource type="Texture2D" uid="uid://bkxp30f7uunsv" path="res://Sprites/Originais/iconEmail.png" id="5_se5e7"]
+
+[node name="TelaPc2" type="CanvasLayer" unique_id=945589558]
+script = ExtResource("1_b5pdf")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=1465540721]
+offset_right = 3840.0
+offset_bottom = 2160.0
+stream = ExtResource("2_rmfc2")
+autoplay = true
+loop = true
+
+[node name="BtnFechar" type="Button" parent="." unique_id=680389311]
+offset_left = 1071.0
+offset_top = 610.0
+offset_right = 1141.0
+offset_bottom = 641.0
+text = "ON/OFF"
+expand_icon = true
+
+[node name="Button" type="Button" parent="." unique_id=703474923]
+offset_left = 15.0
+offset_right = 119.0
+offset_bottom = 99.0
+text = "
+"
+icon = ExtResource("3_gofy4")
+flat = true
+expand_icon = true
+
+[node name="Button3" type="Button" parent="." unique_id=1356296247]
+offset_left = 255.0
+offset_top = 13.0
+offset_right = 360.0
+offset_bottom = 110.0
+icon = ExtResource("5_se5e7")
+flat = true
+expand_icon = true

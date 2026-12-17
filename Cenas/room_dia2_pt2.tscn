@@ -1,0 +1,430 @@
+[gd_scene format=4 uid="uid://b6pap61ofbkjs"]
+
+[ext_resource type="Script" uid="uid://cjp55dq03afos" path="res://Scripts/salas/room_dia_2_pt_2.gd" id="1_h5m8u"]
+[ext_resource type="Texture2D" uid="uid://b8bac7h8wsh2" path="res://Sprites/Sprout Lands - Sprites - Basic pack/Sprout Lands - Sprites - Basic pack/Tilesets/Wooden_House_Walls_Tilset.png" id="1_mcs7j"]
+[ext_resource type="Texture2D" uid="uid://c58w14ofiaujb" path="res://Sprites/Sprout Lands - Sprites - Basic pack/Sprout Lands - Sprites - Basic pack/Tilesets/Doors.png" id="2_h7htg"]
+[ext_resource type="Texture2D" uid="uid://e22w8eoo6as7" path="res://Sprites/Originais/tile_map.png" id="3_iyimx"]
+[ext_resource type="Texture2D" uid="uid://7knw2dwogurm" path="res://Sprites/Originais/janela.png" id="4_h5m8u"]
+[ext_resource type="Texture2D" uid="uid://3omuw0pdck70" path="res://Sprites/Originais/janelaNoite.png" id="5_shw6l"]
+[ext_resource type="Texture2D" uid="uid://bls54rysvvj0u" path="res://Sprites/Originais/estrelaAnim.png" id="6_tj5f8"]
+[ext_resource type="Texture2D" uid="uid://dlvyy7rm7lpsh" path="res://Sprites/Originais/Ventilador.png" id="7_f2ff8"]
+[ext_resource type="Texture2D" uid="uid://5eria1jd3ipq" path="res://Sprites/Originais/tapete.png" id="8_1374d"]
+[ext_resource type="Texture2D" uid="uid://bpx2awkmvxu2w" path="res://Sprites/Originais/planta.png" id="9_1e5bt"]
+[ext_resource type="Script" uid="uid://bdb1opr6h4rii" path="res://Scripts/DialogueBox.gd" id="10_d1tqd"]
+[ext_resource type="AudioStream" uid="uid://cugfhdb0wjwwq" path="res://audios/voz-protagonista2.mp3" id="11_00gn3"]
+[ext_resource type="FontFile" uid="uid://d35ga6nwbo7eo" path="res://retro-gaming/Retro Gaming.ttf" id="12_wy0nm"]
+[ext_resource type="PackedScene" uid="uid://d03hkyxrvcip5" path="res://entites/pc.tscn" id="14_16e5y"]
+[ext_resource type="PackedScene" uid="uid://b14ol4b34iw7q" path="res://entites/telescope_2.tscn" id="15_shw6l"]
+[ext_resource type="Script" uid="uid://cuws1yhdns63g" path="res://Scripts/pause_menu.gd" id="15_v0k4a"]
+[ext_resource type="PackedScene" uid="uid://blblp7jlvvpw6" path="res://entites/teclado.tscn" id="16_uiewh"]
+[ext_resource type="PackedScene" uid="uid://dv1cy3bnasqit" path="res://entites/poster.tscn" id="17_4xd8d"]
+[ext_resource type="PackedScene" uid="uid://br5ca6di6asrm" path="res://entites/bed.tscn" id="18_u3nat"]
+[ext_resource type="PackedScene" uid="uid://b3b04uxa3nwbt" path="res://entites/door.tscn" id="19_h7htg"]
+[ext_resource type="PackedScene" uid="uid://cduh5tu1h2loj" path="res://entites/player.tscn" id="20_iyimx"]
+[ext_resource type="Script" uid="uid://b10hla1t0rwat" path="res://Scripts/quests/quest_ui4.gd" id="22_shw6l"]
+[ext_resource type="AudioStream" uid="uid://cjepagtl2dde6" path="res://audios/SomNotificacao.mp3" id="23_tj5f8"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tj5f8"]
+texture = ExtResource("1_mcs7j")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(3.5971737, -8, 8, -8, 8, 8, 3.4173164, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, -3.5971746, -8, -4.136751, 8, -8, 8)
+3:0/0 = 0
+4:0/0 = 0
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(3.5971737, -8, 8, -8, 8, 8, 3.4173164, 8)
+1:1/0 = 0
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, -3.5971746, -8, -4.136751, 8, -8, 8)
+3:1/0 = 0
+4:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_f2ff8"]
+texture = ExtResource("2_h7htg")
+0:0/0 = 0
+0:1/0 = 0
+0:2/0 = 0
+0:3/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1374d"]
+texture = ExtResource("3_iyimx")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:2/0 = 0
+8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:3/0 = 0
+4:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:3/0 = 0
+5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:3/0 = 0
+6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:3/0 = 0
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:3/0 = 0
+8:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:4/0 = 0
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:4/0 = 0
+4:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:4/0 = 0
+5:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:4/0 = 0
+6:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:4/0 = 0
+7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:4/0 = 0
+8:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+9:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+6:11/0 = 0
+7:11/0 = 0
+8:11/0 = 0
+9:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+5:12/0 = 0
+6:12/0 = 0
+7:12/0 = 0
+8:12/0 = 0
+9:12/0 = 0
+0:13/0 = 0
+1:13/0 = 0
+2:13/0 = 0
+3:13/0 = 0
+4:13/0 = 0
+5:13/0 = 0
+6:13/0 = 0
+7:13/0 = 0
+8:13/0 = 0
+9:13/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1e5bt"]
+texture = ExtResource("4_h5m8u")
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_d1tqd"]
+texture = ExtResource("5_shw6l")
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_2xurm"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_tj5f8")
+sources/1 = SubResource("TileSetAtlasSource_f2ff8")
+sources/2 = SubResource("TileSetAtlasSource_1374d")
+sources/3 = SubResource("TileSetAtlasSource_1e5bt")
+sources/4 = SubResource("TileSetAtlasSource_d1tqd")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_00gn3"]
+texture = ExtResource("6_tj5f8")
+0:0/animation_speed = 2.0
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/animation_frame_2/duration = 1.0
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wy0nm"]
+texture = ExtResource("7_f2ff8")
+1:0/0 = 0
+2:0/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_imiw4"]
+texture = ExtResource("8_1374d")
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_16e5y"]
+texture = ExtResource("9_1e5bt")
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_lvref"]
+sources/1 = SubResource("TileSetAtlasSource_wy0nm")
+sources/2 = SubResource("TileSetAtlasSource_imiw4")
+sources/3 = SubResource("TileSetAtlasSource_16e5y")
+sources/0 = SubResource("TileSetAtlasSource_00gn3")
+
+[node name="RoomDia1" type="Node2D" unique_id=861836667]
+script = ExtResource("1_h5m8u")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=339369546]
+offset_left = 89.0
+offset_top = 74.0
+offset_right = 395.0
+offset_bottom = 257.0
+color = Color(0, 0, 0, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1956103328]
+visibility_layer = 2
+tile_map_data = PackedByteArray("AAAKAAgAAgACAAUAAAALAAgAAgAEAAUAAAAMAAgAAgAEAAUAAAANAAgAAgAEAAUAAAAOAAgAAgAEAAUAAAAPAAgAAgAEAAUAAAAQAAgAAgAEAAUAAAARAAgAAgAEAAUAAAASAAgAAgAGAAcAAAAKAAcAAgAEAAQAAAALAAcAAgAFAAQAAAAMAAcAAwAAAAIAAAANAAcAAwABAAIAAAAOAAcAAwACAAIAAAAPAAcAAwADAAIAAAAQAAcAAgAEAAQAAAARAAcAAgAFAAQAAAASAAcAAgAGAAQAAAASAAkAAgAGAAYAAAASAAoAAgAGAAcAAAASAAsAAgAHAAYAAAASAAwAAgAHAAcAAAAKAAkAAgACAAYAAAAKAAoAAgACAAcAAAALAAkAAgAEAAYAAAALAAoAAgAEAAcAAAAMAAkAAgAFAAYAAAAMAAoAAgAFAAcAAAANAAkAAgAGAAYAAAANAAoAAgAGAAcAAAAOAAkAAgAEAAYAAAAOAAoAAgAEAAcAAAAPAAkAAgAFAAYAAAAPAAoAAgAFAAcAAAAQAAkAAgAEAAYAAAAQAAoAAgAEAAcAAAAKAAsAAgAEAAYAAAAKAAwAAgAEAAcAAAALAAsAAgAFAAYAAAALAAwAAgAFAAcAAAAMAAsAAgAGAAYAAAAMAAwAAgAGAAcAAAANAAsAAgAEAAYAAAANAAwAAgAEAAcAAAAOAAsAAgAFAAYAAAAOAAwAAgAFAAcAAAAPAAsAAgAEAAYAAAAPAAwAAgAEAAcAAAAQAAsAAgAFAAYAAAAQAAwAAgAFAAcAAAARAAsAAgAGAAYAAAARAAwAAgAGAAcAAAARAAkAAgAFAAYAAAARAAoAAgAFAAcAAAAMAA0AAgAEAAYAAAAMAA4AAgAEAAcAAAANAA0AAgAFAAYAAAANAA4AAgAFAAcAAAANAAUAAgAEAAMAAAANAAYAAwABAAEAAAAOAAUAAgAFAAMAAAAOAAYAAwACAAEAAAALAAUAAgAFAAMAAAALAAYAAgAFAAQAAAAMAAUAAgAFAAMAAAAMAAYAAwAAAAEAAAAKAAUAAgAEAAMAAAAKAAYAAgAEAAQAAAAPAAUAAgAEAAMAAAAPAAYAAwADAAEAAAAQAAUAAgAFAAMAAAAQAAYAAgAFAAQAAAARAAUAAgAEAAMAAAARAAYAAgAEAAQAAAASAAUAAgAFAAMAAAASAAYAAgAFAAQAAAATAAkAAAAEAAIAAAATAAoAAAAEAAIAAAATAAsAAAAEAAIAAAATAAwAAAAEAAIAAAATAA0AAAAEAAIAAAASAA0AAAAEAAIAAAARAA0AAAAEAAIAAAAQAA0AAAAEAAIAAAAPAA0AAAAEAAIAAAAOAA0AAAAEAAIAAAAOAA4AAAAEAAIAAAAOAA8AAAAEAAIAAAAPAA8AAAAEAAIAAAAQAA8AAAAEAAIAAAARAA8AAAAEAAIAAAASAA8AAAAEAAIAAAATAA8AAAAEAAIAAAAUAA8AAAAEAAIAAAAVAA8AAAAEAAIAAAAVAA4AAAAEAAIAAAAVAA0AAAAEAAIAAAAUAA0AAAAEAAIAAAAUAAwAAAAEAAIAAAAUAAsAAAAEAAIAAAAUAAoAAAAEAAIAAAAUAAkAAAAEAAIAAAAUAAgAAAAEAAIAAAAUAAcAAAAEAAIAAAAUAAYAAAAEAAIAAAAUAAUAAAAEAAIAAAATAAUAAAAEAAIAAAATAAYAAAAEAAIAAAATAAcAAAAEAAIAAAATAAgAAAAEAAIAAAATAAQAAAAEAAIAAAASAAQAAAAEAAIAAAARAAQAAAAEAAIAAAAQAAQAAAAEAAIAAAAPAAQAAAAEAAIAAAAOAAQAAAAEAAIAAAANAAQAAAAEAAIAAAAMAAQAAAAEAAIAAAALAAQAAAAEAAIAAAAKAAQAAAAEAAIAAAAJAAQAAAAEAAIAAAAJAAUAAAAEAAIAAAAJAAYAAAAEAAIAAAAJAAcAAAAEAAIAAAAJAAgAAAAEAAIAAAAJAAkAAAAEAAIAAAAJAAoAAAAEAAIAAAAJAAsAAAAEAAIAAAAJAAwAAAAEAAIAAAAJAA0AAAAEAAIAAAAKAA0AAAAEAAIAAAALAA0AAAAEAAIAAAALAA4AAAAEAAIAAAAKAA4AAAAEAAIAAAAJAA4AAAAEAAIAAAAJAA8AAAAEAAIAAAAKAA8AAAAEAAIAAAALAA8AAAAEAAIAAAAMAA8AAAAEAAIAAAANAA8AAAAEAAIAAAAUAAQAAAAEAAIAAAA=")
+tile_set = SubResource("TileSet_2xurm")
+
+[node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=1646647273]
+tile_map_data = PackedByteArray("AAANAAQAAQABAAAAAAANAAUAAQABAAEAAAANAAYAAQABAAIAAAAOAAQAAQACAAAAAAAOAAUAAQACAAEAAAAOAAYAAQACAAIAAAARAAsAAwAAAAAAAAARAAwAAwAAAAEAAAASAAsAAwABAAAAAAASAAwAAwABAAEAAAAQAAgAAgAAAAAAAAAQAAkAAgAAAAEAAAARAAgAAgABAAAAAAARAAkAAgABAAEAAAA=")
+tile_set = SubResource("TileSet_lvref")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1722153741]
+position = Vector2(238, 155)
+zoom = Vector2(4, 4)
+
+[node name="DialogueBox" type="CanvasLayer" parent="." unique_id=740325180]
+visible = false
+script = ExtResource("10_d1tqd")
+
+[node name="Panel" type="Panel" parent="DialogueBox" unique_id=564740601]
+offset_left = 6.0
+offset_top = 542.0
+offset_right = 715.0
+offset_bottom = 647.0
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="DialogueBox/Panel" unique_id=1232509063]
+stream = ExtResource("11_00gn3")
+volume_db = 24.0
+pitch_scale = 0.33
+bus = &"SFX"
+
+[node name="Label" type="Label" parent="DialogueBox/Panel" unique_id=1905240328]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 5.0
+offset_right = 98.0
+offset_bottom = 33.0
+theme_override_fonts/font = ExtResource("12_wy0nm")
+theme_override_font_sizes/font_size = 20
+text = "hummm"
+
+[node name="pc" parent="." unique_id=49709526 instance=ExtResource("14_16e5y")]
+position = Vector2(170, 127)
+
+[node name="Telescope2" parent="." unique_id=37179337 instance=ExtResource("15_shw6l")]
+position = Vector2(223, 128)
+
+[node name="PauseMenu" type="CanvasLayer" parent="." unique_id=1973916859]
+visible = false
+script = ExtResource("15_v0k4a")
+
+[node name="ColorRect" type="ColorRect" parent="PauseMenu" unique_id=76558681]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6156863)
+
+[node name="ButtonContinuar" type="Button" parent="PauseMenu" unique_id=1101105104]
+offset_left = 1.0
+offset_top = 238.0
+offset_right = 229.0
+offset_bottom = 321.0
+text = "Continuar"
+
+[node name="ButtonSair" type="Button" parent="PauseMenu" unique_id=1717577669]
+offset_left = 5.0
+offset_top = 345.0
+offset_right = 232.0
+offset_bottom = 423.0
+text = "Sair"
+
+[node name="ButtonMenu" type="Button" parent="PauseMenu" unique_id=1933948131]
+offset_left = 2.0
+offset_top = 454.0
+offset_right = 235.0
+offset_bottom = 532.0
+text = "Menu"
+
+[node name="teclado" parent="." unique_id=1564343803 instance=ExtResource("16_uiewh")]
+position = Vector2(255, 127)
+
+[node name="Poster" parent="." unique_id=2014436417 instance=ExtResource("17_4xd8d")]
+position = Vector2(193, 116)
+dialogue_lines = Array[String](["A chuva... Faltam 3 dias, vai ser muito especial..."])
+
+[node name="bed" parent="." unique_id=1445246611 instance=ExtResource("18_u3nat")]
+position = Vector2(286, 131)
+
+[node name="Door" parent="." unique_id=1595480160 instance=ExtResource("19_h7htg")]
+position = Vector2(198, 232)
+
+[node name="Player" parent="." unique_id=283352557 instance=ExtResource("20_iyimx")]
+position = Vector2(251, 143)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1737274682]
+script = ExtResource("22_shw6l")
+proxima_cena = "uid://bsabv5fq1lqcq"
+
+[node name="Painel" type="PanelContainer" parent="CanvasLayer" unique_id=2069538094]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Margem" type="MarginContainer" parent="CanvasLayer/Painel" unique_id=1946195566]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Painel/Margem" unique_id=407311986]
+layout_mode = 2
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=923340695]
+stream = ExtResource("23_tj5f8")
+
+[connection signal="pressed" from="PauseMenu/ButtonContinuar" to="PauseMenu" method="_on_button_continuar_pressed"]
+[connection signal="pressed" from="PauseMenu/ButtonSair" to="PauseMenu" method="_on_btn_sair_pressed"]
+[connection signal="pressed" from="PauseMenu/ButtonMenu" to="PauseMenu" method="_on_btn_menu_pressed"]

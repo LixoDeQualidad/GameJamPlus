@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://dm5l1n6bvx721"]
+
+[ext_resource type="Script" uid="uid://br3lfg5dlwcef" path="res://Final/cena_dialogo.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://b7mrbepuiu7vr" path="res://Final/dialog_box.tscn" id="2"]
+[ext_resource type="Script" uid="uid://deyyjeneq53tb" path="res://Final/fala_cena.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://dnua7wl6f5lvx" path="res://Sprites/Originais/IconMain.png" id="3_r5dr0"]
+[ext_resource type="AudioStream" uid="uid://cugfhdb0wjwwq" path="res://audios/voz-protagonista2.mp3" id="4_ti7d8"]
+[ext_resource type="Texture2D" uid="uid://bjqo7iv082m4p" path="res://Sprites/Originais/IconGirl.png" id="5_a30vs"]
+[ext_resource type="AudioStream" uid="uid://u5qhvdxyevib" path="res://audios/voz-namorada.mp3" id="6_n46sq"]
+
+[sub_resource type="Resource" id="Resource_0e1ww"]
+script = ExtResource("3")
+text = "uhu"
+icon = ExtResource("3_r5dr0")
+voice_sound = ExtResource("4_ti7d8")
+
+[sub_resource type="Resource" id="Resource_m176g"]
+script = ExtResource("3")
+text = "uhu nada"
+icon = ExtResource("5_a30vs")
+lado = 1
+voice_sound = ExtResource("6_n46sq")
+
+[sub_resource type="Resource" id="Resource_r5dr0"]
+script = ExtResource("3")
+text = "uhu simmm me deixa"
+icon = ExtResource("3_r5dr0")
+voice_sound = ExtResource("4_ti7d8")
+
+[sub_resource type="Resource" id="Resource_eyknp"]
+script = ExtResource("3")
+text = "deixo nao fi"
+icon = ExtResource("5_a30vs")
+lado = 1
+voice_sound = ExtResource("6_n46sq")
+
+[node name="CenaDialogo" type="Control" unique_id=1452776033]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+falas = Array[ExtResource("3")]([SubResource("Resource_0e1ww"), SubResource("Resource_m176g"), SubResource("Resource_r5dr0"), SubResource("Resource_eyknp")])
+
+[node name="Fundo" type="ColorRect" parent="." unique_id=1883558523]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.08, 0.08, 0.12, 1)
+
+[node name="DialogBox" parent="." unique_id=1484679854 instance=ExtResource("2")]

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://5q1hnqqq0hta"]
+
+[ext_resource type="Script" uid="uid://cflpe455wjfuv" path="res://Scripts/roupas_sujas_item.gd" id="1_56d8d"]
+[ext_resource type="Texture2D" uid="uid://ddil3wlggjb3a" path="res://Sprites/Originais/BlusaSuja2.png" id="1_qhcn5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pfyk3"]
+radius = 10.198039
+
+[node name="RoupasSujasItem" type="Area2D" unique_id=1355110754]
+collision_mask = 3
+script = ExtResource("1_56d8d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1698782925]
+position = Vector2(-1, 1)
+shape = SubResource("CircleShape2D_pfyk3")
+debug_color = Color(0.49411765, 0.90588236, 1, 0.011764706)
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1249161317 groups=["item_limpeza"]]
+offset_left = -10.0
+offset_top = 7.0
+offset_right = 10.0
+offset_bottom = 11.0
+rounded = true
+show_percentage = false
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=961947311]
+position = Vector2(-1, -2.0000002)
+scale = Vector2(0.32421875, 0.28906253)
+texture = ExtResource("1_qhcn5")

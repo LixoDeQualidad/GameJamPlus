@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://b14ol4b34iw7q"]
+
+[ext_resource type="Script" uid="uid://dai56k6xc0pwo" path="res://Scripts/telescope_2.gd" id="1_rqdy1"]
+[ext_resource type="Texture2D" uid="uid://5cc7nhff5coq" path="res://Sprites/Originais/telescope.png" id="2_q77ec"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fnjf6"]
+size = Vector2(18, 25.99916)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_aty7y"]
+radius = 0.98480785
+height = 18.073837
+
+[node name="Telescope2" type="Area2D" unique_id=37179337]
+script = ExtResource("1_rqdy1")
+
+[node name="Telescope" type="Sprite2D" parent="." unique_id=293499517]
+position = Vector2(-2, -16)
+scale = Vector2(0.71875, 0.796875)
+texture = ExtResource("2_q77ec")
+
+[node name="InteractionArea" type="Area2D" parent="." unique_id=553712724]
+rotation = -0.00083296926
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=924134815]
+position = Vector2(-0.9999999, 3.9995804)
+shape = SubResource("RectangleShape2D_fnjf6")
+debug_color = Color(1, 1, 1, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1322148177]
+position = Vector2(-2.0000002, -2.9802322e-08)
+rotation = 1.7453293
+shape = SubResource("CapsuleShape2D_aty7y")
+
+[connection signal="body_entered" from="InteractionArea" to="." method="_on_interaction_area_body_entered"]
+[connection signal="body_exited" from="InteractionArea" to="." method="_on_interaction_area_body_exited"]
