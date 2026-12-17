@@ -4,7 +4,7 @@ signal chegou
 
 
 @onready var sprite: AnimatedSprite2D = get_node_or_null("AnimatedSprite2D") # opcional
-@onready var dialogue_box = get_node("/root/roomDia1Pt2/DialogueBox")
+@onready var dialogue_box = get_node("/root/RoomDia1/DialogueBox")
 
 @export_group("Diálogo")
 @export var dialogue_lines: Array[String] = [
@@ -12,7 +12,7 @@ signal chegou
 ]
 
 @export_group("Movimento")
-@onready var destino = get_node("/root/roomDia1Pt2/destinoNPC")
+@onready var destino = get_node("/root/RoomDia1/destinoNPC")
 @export var velocidade := 60.0
 @export var comecar_andando := true    # se false, chame iniciar_caminhada() por código
 

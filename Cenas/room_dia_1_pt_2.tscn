@@ -308,8 +308,8 @@ sources/0 = SubResource("TileSetAtlasSource_355cd")
 
 [sub_resource type="Resource" id="Resource_a0sg6"]
 script = ExtResource("22_vwlyl")
-text = "Oi Dante! ví que você pediu comida, o entregador estava lá embaixo esperando por você, 
-então eu peguei"
+text = "Oi Dante! ví que você pediu comida, 
+o entregador estava lá embaixo esperando por você, então eu peguei"
 voice_sound = ExtResource("23_d73qt")
 metadata/_custom_type_script = "uid://bxf3ysyw521en"
 

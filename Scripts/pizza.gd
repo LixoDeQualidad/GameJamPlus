@@ -16,7 +16,7 @@ var player_in_range := false
 var image_open := false
 var ja_interagido := false
 
-@onready var dialogue_box = get_node("/root/roomDia1Pt2/DialogueBox") # ajuste o caminho
+@onready var dialogue_box = get_node("/root/RoomDia1/DialogueBox") # ajuste o caminho
 
 
 
