@@ -1,29 +1,85 @@
 [gd_scene format=3 uid="uid://d2r2twi7lgc1q"]
 
 [ext_resource type="Script" uid="uid://dy30cr7i5dkm7" path="res://Scripts/telescope_view.gd" id="1_u244v"]
-[ext_resource type="Texture2D" uid="uid://dj5s0eap36644" path="res://Sprites/Originais/vista.jpg" id="2_mpc83"]
+[ext_resource type="Shader" uid="uid://dy05a05lyfsog" path="res://Cenas/telescope_view.gdshader" id="3_l1wh7"]
 [ext_resource type="Shader" uid="uid://bvxh2b6ipy6lx" path="res://Scripts/telescope_view.gdshader" id="3_pjfli"]
 [ext_resource type="Script" uid="uid://b1i5bhywiv2in" path="res://Scripts/color_rect.gd" id="4_4ywfs"]
+[ext_resource type="Texture2D" uid="uid://tab2hylf515c" path="res://Sprites/Originais/estrelado.png" id="4_ggwox"]
+[ext_resource type="Texture2D" uid="uid://dwy4dsqgknbqx" path="res://Sprites/Originais/netuno.png" id="4_sj5h6"]
+[ext_resource type="FontFile" uid="uid://d35ga6nwbo7eo" path="res://retro-gaming/Retro Gaming.ttf" id="7_o45qg"]
+[ext_resource type="Script" uid="uid://b66dj4c7xuqmg" path="res://Scripts/constelacao.gd" id="7_sj5h6"]
+[ext_resource type="Texture2D" uid="uid://meg77diukorv" path="res://Sprites/Originais/estrela.png" id="8_o45qg"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_58nyq"]
+shader = ExtResource("3_l1wh7")
+shader_parameter/blur = 0.354000016815
+shader_parameter/raio_max = 14.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_qwd6t"]
 shader = ExtResource("3_pjfli")
 shader_parameter/radius = 0.4
 shader_parameter/softness = 0.005
 
-[node name="TelescopeView" type="Node2D" unique_id=315595028]
+[node name="TelescopeView" type="CanvasLayer" unique_id=315595028]
+layer = 5
 script = ExtResource("1_u244v")
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=136003510]
-position = Vector2(578, 324)
+[node name="Fundo" type="TextureRect" parent="." unique_id=844053621]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_ggwox")
+expand_mode = 1
+stretch_mode = 6
 
-[node name="Vista" type="Sprite2D" parent="." unique_id=281367154]
-position = Vector2(576.5, 329)
-scale = Vector2(3.2083333, 1.8055556)
-texture = ExtResource("2_mpc83")
+[node name="Foco" type="Control" parent="." unique_id=1684857143]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1516361877]
+[node name="Planeta" type="TextureRect" parent="Foco" unique_id=278102414]
+material = SubResource("ShaderMaterial_58nyq")
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -80.0
+offset_top = -100.0
+offset_right = 80.0
+offset_bottom = 43.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_sj5h6")
+expand_mode = 1
+stretch_mode = 5
 
-[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=226670371]
+[node name="Barra" type="ProgressBar" parent="Foco" unique_id=1076038704]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -97.0
+offset_top = 60.0
+offset_right = 98.0
+offset_bottom = 85.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+show_percentage = false
+
+[node name="Mascara" type="ColorRect" parent="." unique_id=226670371]
 material = SubResource("ShaderMaterial_qwd6t")
 anchors_preset = 15
 anchor_right = 1.0
@@ -32,3 +88,26 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 script = ExtResource("4_4ywfs")
+
+[node name="Constelacao" type="Control" parent="." unique_id=1224812253]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("7_sj5h6")
+textura_estrela = ExtResource("8_o45qg")
+
+[node name="Instrucao" type="Label" parent="." unique_id=1202234794]
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 19.0
+offset_bottom = 80.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("7_o45qg")
+theme_override_font_sizes/font_size = 15
+text = "instrucoes"
+horizontal_alignment = 1
+vertical_alignment = 1

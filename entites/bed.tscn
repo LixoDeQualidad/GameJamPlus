@@ -2,15 +2,31 @@
 
 [ext_resource type="Script" uid="uid://cp73sjsclkubh" path="res://Scripts/bed.gd" id="1_hdqup"]
 [ext_resource type="Texture2D" uid="uid://buny642ue0oyp" path="res://Sprites/Originais/bed.png" id="2_py1pt"]
+[ext_resource type="Texture2D" uid="uid://bqiknmplptica" path="res://Sprites/Originais/naCama.png" id="3_py1pt"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_py1pt"]
+atlas = ExtResource("3_py1pt")
+region = Rect2(0, 0, 48, 68)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bw38i"]
+atlas = ExtResource("3_py1pt")
+region = Rect2(48, 0, 48, 68)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_402br"]
+atlas = ExtResource("3_py1pt")
+region = Rect2(96, 0, 48, 68)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_58nyq"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": null
+"texture": SubResource("AtlasTexture_py1pt")
 }, {
 "duration": 1.0,
-"texture": null
+"texture": SubResource("AtlasTexture_bw38i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_402br")
 }],
 "loop": 0,
 "name": &"lay_down",
@@ -18,26 +34,30 @@ animations = [{
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_pfyk3"]
-radius = 23.194826
+radius = 18.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pfyk3"]
-size = Vector2(16, 20)
+size = Vector2(24, 30)
 
 [node name="bed" type="Area2D" unique_id=1445246611]
 script = ExtResource("1_hdqup")
 
 [node name="Bed" type="Sprite2D" parent="." unique_id=1554177767]
-scale = Vector2(0.35106382, 0.38235295)
+position = Vector2(4.000001, 8.500002)
+scale = Vector2(0.5106383, 0.5441176)
 texture = ExtResource("2_py1pt")
 
 [node name="PlayerSleepAnim" type="AnimatedSprite2D" parent="." unique_id=2070302983]
-position = Vector2(4, -20)
+visible = false
+position = Vector2(4, 8.499999)
+scale = Vector2(0.5, 0.5441177)
 sprite_frames = SubResource("SpriteFrames_58nyq")
 animation = &"lay_down"
 
 [node name="InteractionArea" type="Area2D" parent="." unique_id=175228674]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=1414432931]
+position = Vector2(5, 8)
 shape = SubResource("CircleShape2D_pfyk3")
 debug_color = Color(1, 1, 1, 0.23137255)
 
@@ -45,6 +65,7 @@ debug_color = Color(1, 1, 1, 0.23137255)
 position = Vector2(-13, 0)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1497141308]
+position = Vector2(4, 9)
 shape = SubResource("RectangleShape2D_pfyk3")
 
 [connection signal="body_entered" from="InteractionArea" to="." method="_on_body_entered"]

@@ -12,27 +12,17 @@ size = Vector2(16, 15)
 [sub_resource type="CircleShape2D" id="CircleShape2D_ebum8"]
 radius = 18.0
 
-[node name="Door2" type="Node2D" unique_id=1668443894]
+[node name="Door2" type="Area2D" unique_id=1656082426]
 script = ExtResource("1_osht8")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=570268613]
 position = Vector2(8, 6.5)
 shape = SubResource("RectangleShape2D_pfyk3")
-one_way_collision = true
 
 [node name="KnockSound" type="AudioStreamPlayer2D" parent="." unique_id=601190414]
 stream = ExtResource("3_lrxva")
 
 [node name="KnockTimer" type="Timer" parent="." unique_id=1585239456]
-
-[node name="Icon" type="Label" parent="." unique_id=986353129]
-offset_left = 7.0
-offset_top = -9.0
-offset_right = 10.0
-offset_bottom = 3.0
-theme_override_colors/font_color = Color(0.98762864, 0, 0.121233486, 1)
-theme_override_font_sizes/font_size = 8
-text = "!"
 
 [node name="InteractionArea" type="Area2D" parent="." unique_id=1202912111]
 

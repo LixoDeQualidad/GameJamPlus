@@ -23,6 +23,7 @@ buses/default_bus_layout="uid://cbg0j4pdbbq53"
 
 MusicManager="*uid://dv4xnstffwfkb"
 Settings="*uid://dmn6epcv8qits"
+Transicao="*uid://dd8rno8kocbjm"
 
 [display]
 
@@ -33,6 +34,10 @@ window/stretch/aspect="expand"
 
 Player=""
 item_quest=""
+item_limpeza=""
+namorada=""
+cama=""
+telescopio=""
 
 [input]
 

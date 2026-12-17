@@ -1,16 +1,19 @@
 [gd_scene format=3 uid="uid://c4scs0i7viqs1"]
 
 [ext_resource type="Script" uid="uid://chphgb6utg5gs" path="res://Scripts/tela_pc.gd" id="1_d1kcw"]
-[ext_resource type="Texture2D" uid="uid://w1lmsfgbtomd" path="res://Sprites/Originais/images.jpg" id="1_rx0vj"]
+[ext_resource type="VideoStream" uid="uid://d3hpokylcwfok" path="res://Sprites/Originais/wppVdo.ogv" id="3_5rgsh"]
 [ext_resource type="Texture2D" uid="uid://dsd6vnxspkfax" path="res://Sprites/Originais/pixil-logo-food.png" id="3_e63rd"]
+[ext_resource type="Texture2D" uid="uid://bkxp30f7uunsv" path="res://Sprites/Originais/iconEmail.png" id="5_5rgsh"]
 
 [node name="TelaPc" type="CanvasLayer" unique_id=2080619803]
 script = ExtResource("1_d1kcw")
 
-[node name="Images" type="Sprite2D" parent="." unique_id=1664855531]
-position = Vector2(575, 324.5)
-scale = Vector2(1.6485714, 1.4908676)
-texture = ExtResource("1_rx0vj")
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=1343747114]
+offset_right = 3840.0
+offset_bottom = 2160.0
+stream = ExtResource("3_5rgsh")
+autoplay = true
+loop = true
 
 [node name="BtnFechar" type="Button" parent="." unique_id=469276230]
 offset_left = 1071.0
@@ -18,13 +21,23 @@ offset_top = 610.0
 offset_right = 1141.0
 offset_bottom = 641.0
 text = "ON/OFF"
+expand_icon = true
 
 [node name="Button" type="Button" parent="." unique_id=106641852]
-offset_left = 557.0
-offset_top = 294.0
-offset_right = 619.0
-offset_bottom = 352.0
+offset_left = 15.0
+offset_right = 119.0
+offset_bottom = 99.0
 text = "
 "
 icon = ExtResource("3_e63rd")
 flat = true
+expand_icon = true
+
+[node name="Button3" type="Button" parent="." unique_id=1669153785]
+offset_left = 255.0
+offset_top = 13.0
+offset_right = 360.0
+offset_bottom = 110.0
+icon = ExtResource("5_5rgsh")
+flat = true
+expand_icon = true

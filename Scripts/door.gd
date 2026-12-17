@@ -1,5 +1,5 @@
 extends Area2D
-@onready var dica: Label = $Label
+
 signal interagido
 var ja_interagido := false
 
@@ -17,8 +17,6 @@ var player_in_range: Node = null
 
 @onready var dialogue_box = get_node("/root/RoomDia1/DialogueBox")# ajuste o caminho
 
-func _ready() -> void:
-	dica.visible = false
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("interact") and player_in_range:
@@ -28,14 +26,14 @@ func _unhandled_input(event: InputEvent) -> void:
 func _on_interaction_area_body_entered(body: Node2D) -> void:
 	if body.has_method("play_nop"):
 		player_in_range = body
-		dica.visible = true
+
 
 
 func _on_interaction_area_body_exited(body: Node2D) -> void:
 	if body == player_in_range:
 		player_in_range = null
 		_end_dialogue()
-		dica.visible = false
+
 
 func _process(_delta):
 	if player_in_range and Input.is_action_just_pressed("interact"):

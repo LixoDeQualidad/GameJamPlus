@@ -5,6 +5,7 @@ extends Node2D
 @onready var exit_point: Marker2D = $ExitPoint
 signal interagido
 @export var nome_item: String = "Item"
+signal cama_usada
 
 var player_in_range: Node2D = null
 var is_occupied := false
@@ -46,6 +47,7 @@ func _lay_down() -> void:
 	await sleep_anim.animation_finished
 	busy = false
 	interagido.emit()
+	cama_usada.emit()
 
 func _get_up() -> void:
 	busy = true

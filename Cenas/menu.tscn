@@ -1,6 +1,10 @@
 [gd_scene format=3 uid="uid://d3wpwo4uncn0t"]
 
 [ext_resource type="Script" uid="uid://cn7wikunka56x" path="res://Scripts/salas/menu.gd" id="1_pveh2"]
+[ext_resource type="Texture2D" uid="uid://djf0p2pw4tj3o" path="res://Sprites/Originais/prototipo_-_menu_1.png" id="2_fapvr"]
+[ext_resource type="Texture2D" uid="uid://2e2xgna6bcnv" path="res://Sprites/Originais/BtnConfg.png" id="3_kdsmm"]
+[ext_resource type="Texture2D" uid="uid://dl8muicq6ntuv" path="res://Sprites/Originais/BtnJogar.png" id="4_8lfl8"]
+[ext_resource type="Texture2D" uid="uid://rpefc05yl4tr" path="res://Sprites/Originais/BtnSair.png" id="5_plcv4"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_svhir"]
 bg_color = Color(1, 1, 1, 0.15686275)
@@ -20,41 +24,43 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_pveh2")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1290922849]
-layout_mode = 0
-offset_right = 1154.0
-offset_bottom = 646.0
-color = Color(0, 0, 0, 1)
+[node name="PrototipoMenu1" type="Sprite2D" parent="." unique_id=1759578884]
+position = Vector2(576, 325)
+scale = Vector2(0.6020833, 0.6037037)
+texture = ExtResource("2_fapvr")
 
 [node name="Configurações" type="Button" parent="." unique_id=271299095]
 layout_mode = 0
-offset_left = 6.0
-offset_top = 423.0
-offset_right = 281.0
-offset_bottom = 528.0
+offset_left = 339.0
+offset_top = 455.0
+offset_right = 788.0
+offset_bottom = 560.0
 theme_override_font_sizes/font_size = 23
 theme_override_styles/normal = SubResource("StyleBoxFlat_svhir")
-text = "Configurações"
+icon = ExtResource("3_kdsmm")
+flat = true
 
 [node name="Jogar" type="Button" parent="." unique_id=790670157]
 layout_mode = 0
-offset_left = 8.0
-offset_top = 180.0
-offset_right = 246.0
-offset_bottom = 271.0
+offset_left = 343.0
+offset_top = 212.0
+offset_right = 791.0
+offset_bottom = 303.0
 theme_override_font_sizes/font_size = 23
 theme_override_styles/normal = SubResource("StyleBoxFlat_ebum8")
-text = "Jogar"
+icon = ExtResource("4_8lfl8")
+flat = true
 
 [node name="Sair" type="Button" parent="." unique_id=132195987]
 layout_mode = 0
-offset_left = 9.0
-offset_top = 303.0
-offset_right = 258.0
-offset_bottom = 401.0
+offset_left = 342.0
+offset_top = 337.0
+offset_right = 791.0
+offset_bottom = 435.0
 theme_override_font_sizes/font_size = 23
 theme_override_styles/normal = SubResource("StyleBoxFlat_xvf33")
-text = "Sair"
+icon = ExtResource("5_plcv4")
+flat = true
 
 [connection signal="pressed" from="Configurações" to="." method="_on_btn_opcoes_pressed"]
 [connection signal="pressed" from="Jogar" to="." method="_on_btn_jogar_pressed"]

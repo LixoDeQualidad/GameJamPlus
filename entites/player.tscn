@@ -243,19 +243,19 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xvf33"]
-size = Vector2(7, 9)
+size = Vector2(9, 8.5)
 
 [node name="Player" type="CharacterBody2D" unique_id=283352557 groups=["Player"]]
 script = ExtResource("1_60y1q")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2122417336]
-position = Vector2(-5.9604645e-08, 0.5)
-scale = Vector2(0.46875, 0.46875)
+position = Vector2(3.75, 3.5000007)
+scale = Vector2(0.703125, 0.65625006)
 sprite_frames = SubResource("SpriteFrames_sca1b")
 animation = &"nop"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1907008839]
-position = Vector2(-0.5, 3.5)
+position = Vector2(3.5, 9.25)
 shape = SubResource("RectangleShape2D_xvf33")
 
 [node name="SomPassos" type="AudioStreamPlayer2D" parent="." unique_id=493363405]

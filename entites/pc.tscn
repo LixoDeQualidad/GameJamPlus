@@ -3,10 +3,9 @@
 [ext_resource type="Texture2D" uid="uid://do3wcxfwjp3er" path="res://Sprites/Originais/pc.png" id="1_gqhp3"]
 [ext_resource type="Script" uid="uid://beoxpfd03abaa" path="res://Scripts/pc.gd" id="1_thc4q"]
 [ext_resource type="PackedScene" uid="uid://c4scs0i7viqs1" path="res://Cenas/tela_pc.tscn" id="2_7w8w8"]
-[ext_resource type="FontFile" uid="uid://d35ga6nwbo7eo" path="res://fonte/retro-gaming/Retro Gaming.ttf" id="4_vhqh3"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_ebum8"]
-radius = 23.194826
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_crhat"]
+size = Vector2(20, 26)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pfyk3"]
 size = Vector2(20, 5)
@@ -23,19 +22,9 @@ texture = ExtResource("1_gqhp3")
 [node name="InteractionArea" type="Area2D" parent="." unique_id=2109692321]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=1827538712]
-position = Vector2(0, -1)
-shape = SubResource("CircleShape2D_ebum8")
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_crhat")
 debug_color = Color(1, 1, 1, 0.07058824)
-
-[node name="Label" type="Label" parent="." unique_id=2060485827]
-offset_left = -14.0
-offset_top = -16.0
-offset_right = 16.0
-offset_bottom = -10.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("4_vhqh3")
-theme_override_font_sizes/font_size = 4
-text = "Amo  meu  pc"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=174971503]
 position = Vector2(0, 0.5)

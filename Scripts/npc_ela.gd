@@ -2,7 +2,7 @@ extends Area2D
 signal interagido
 signal chegou
 
-@onready var dica: Label = $Label
+
 @onready var sprite: AnimatedSprite2D = get_node_or_null("AnimatedSprite2D") # opcional
 @onready var dialogue_box = get_node("/root/roomDia1Pt2/DialogueBox")
 
@@ -27,7 +27,6 @@ var ultima_direcao := Vector2.DOWN
 
 
 func _ready() -> void:
-	dica.visible = false
 	_tocar_anim("idle")
 
 	if destino:
@@ -46,7 +45,7 @@ func iniciar_caminhada() -> void:
 		return
 	andando = true
 	pode_interagir = false
-	dica.visible = false
+
 
 
 func _physics_process(delta: float) -> void:
@@ -90,8 +89,7 @@ func _chegar() -> void:
 	pode_interagir = true
 	_tocar_anim("idle")
 	chegou.emit()
-	if player_in_range:
-		dica.visible = true
+
 
 
 func _tocar_anim(nome: String) -> void:
@@ -108,13 +106,13 @@ func _tocar_anim(nome: String) -> void:
 func _on_body_entered(body):
 	if body.is_in_group("Player"):
 		player_in_range = true
-		dica.visible = pode_interagir
+
 
 func _on_body_exited(body):
 	if body.is_in_group("Player"):
 		player_in_range = false
 		_end_dialogue()
-		dica.visible = false
+
 
 
 func _process(_delta):
@@ -138,7 +136,7 @@ func _process(_delta):
 func _start_dialogue():
 	is_talking = true
 	dialogue_index = 0
-	dica.visible = false
+
 	dialogue_box.show()
 	dialogue_box.set_text(dialogue_lines[dialogue_index])
 
@@ -152,5 +150,3 @@ func _advance_dialogue():
 func _end_dialogue():
 	is_talking = false
 	dialogue_box.hide()
-	if player_in_range and pode_interagir:
-		dica.visible = true

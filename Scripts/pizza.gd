@@ -1,12 +1,12 @@
 extends Area2D
 signal interagido
 
-@onready var dica: Label = $Label
+
 @export var nome_item: String = "Item"
 
 
 @export var dialogue_lines: Array[String] = [
-	"...que ta até gostoso"
+	"... está gostoso"
 ]
   # arraste a imagem aqui pelo Inspector
 
@@ -19,22 +19,21 @@ var ja_interagido := false
 @onready var dialogue_box = get_node("/root/roomDia1Pt2/DialogueBox") # ajuste o caminho
 
 
-func _ready() -> void:
-	dica.visible = false
+
 
 
 
 func _on_body_entered(body):
 	if body.is_in_group("Player"):
 		player_in_range = true
-		dica.visible = true
+
 
 func _on_body_exited(body):
 	if body.is_in_group("Player"):
 		player_in_range = false
 		_end_dialogue()   # só fecha a caixa, sem apagar o item
-		_close_image()
-		dica.visible = false
+
+
 
 
 
@@ -58,12 +57,6 @@ func _process(_delta):
 
 
 
-
-
-func _close_image() -> void:
-
-	if player_in_range:
-		dica.visible = true
 
 
 func _start_dialogue():

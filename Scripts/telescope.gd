@@ -1,30 +1,33 @@
 extends Area2D
 
-
 signal interagido
-var ja_interagido := false
+signal minigame_concluido          # NOVO
 
+var ja_interagido := false
+var ja_concluido := false          # NOVO
 
 @export var view_scene: PackedScene   # arraste TelescopeView.tscn aqui
-@onready var dica: Label = $Label
+
 
 var player: Node2D = null
 var view: Node = null
 
-func _ready() -> void:
-	body_entered.connect(_on_body_entered)
-	body_exited.connect(_on_body_exited)
-	dica.visible = false
+
+
+
+
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("Player"):
 		player = body
-		dica.visible = true
+
+
 
 func _on_body_exited(body: Node2D) -> void:
 	if body == player and view == null:
 		player = null
-		dica.visible = false
+
+
 
 func _unhandled_input(event: InputEvent) -> void:
 	if player and view == null and event.is_action_pressed("interact"):
@@ -37,15 +40,25 @@ func _unhandled_input(event: InputEvent) -> void:
 
 func _open_view() -> void:
 	view = view_scene.instantiate()
-	view.global_position = global_position  # a visão começa no telescópio
+	# (removido: view.global_position, CanvasLayer não tem posição)
 	view.closed.connect(_on_view_closed)
+	view.minigame_concluido.connect(_on_minigame_concluido)   # NOVO
 	get_tree().current_scene.add_child(view)
-	player.set_physics_process(false)       # trava o player
+	player.set_physics_process(false)
+							  # NOVO
+
+
+func _on_minigame_concluido() -> void:                         # NOVO
+	if not ja_concluido:
+		ja_concluido = true
+		minigame_concluido.emit()
+
 
 func _on_view_closed() -> void:
 	view = null
 	if player:
 		player.set_physics_process(true)
+							  # NOVO
 		var cam := player.get_node_or_null("Camera2D") as Camera2D
 		if cam:
-			cam.make_current()              # devolve a câmera ao player
+			cam.make_current()

@@ -1,7 +1,7 @@
 extends Area2D
 signal interagido
 
-@onready var dica: Label = $Label
+
 @onready var image_viewer: TextureRect = $ImageLayer/ImageViewer
 
 @export var dialogue_lines: Array[String] = [
@@ -19,7 +19,7 @@ var ja_interagido := false
 
 
 func _ready() -> void:
-	dica.visible = false
+
 	image_viewer.visible = false
 	if image_texture:
 		image_viewer.texture = image_texture
@@ -28,14 +28,14 @@ func _ready() -> void:
 func _on_body_entered(body):
 	if body.is_in_group("Player"):
 		player_in_range = true
-		dica.visible = true
+
 
 func _on_body_exited(body):
 	if body.is_in_group("Player"):
 		player_in_range = false
 		_end_dialogue()
 		_close_image()
-		dica.visible = false
+
 
 
 func _process(_delta):
@@ -67,7 +67,7 @@ func _open_image() -> void:
 		return
 	image_open = true
 	image_viewer.visible = true
-	dica.visible = false
+
 
 
 func _close_image() -> void:
@@ -75,8 +75,8 @@ func _close_image() -> void:
 		return
 	image_open = false
 	image_viewer.visible = false
-	if player_in_range:
-		dica.visible = true
+
+
 
 
 func _start_dialogue():

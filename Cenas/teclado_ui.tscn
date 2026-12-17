@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://b637o1sa4mhrp" path="res://Scripts/teclado_ui.gd" id="1_tui"]
 [ext_resource type="Texture2D" uid="uid://cnvqakhpuu1e7" path="res://Sprites/Originais/tecladoUI.png" id="2_5il12"]
 [ext_resource type="AudioStream" uid="uid://cjwtsek58do71" path="res://audios/teclado.mp3" id="3_f8fpj"]
+[ext_resource type="FontFile" uid="uid://d35ga6nwbo7eo" path="res://retro-gaming/Retro Gaming.ttf" id="4_suytd"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vazio"]
 
@@ -425,3 +426,14 @@ offset_bottom = 514.0
 [node name="Som" type="AudioStreamPlayer" parent="." unique_id=52958523]
 stream = ExtResource("3_f8fpj")
 max_polyphony = 4
+bus = &"SFX"
+
+[node name="Label" type="Label" parent="." unique_id=205436018]
+offset_left = -1.0
+offset_top = 500.0
+offset_right = 2013.0
+offset_bottom = 652.0
+theme_override_colors/font_color = Color(0.8793608, 0.7903941, 0.6135579, 1)
+theme_override_fonts/font = ExtResource("4_suytd")
+theme_override_font_sizes/font_size = 48
+text = "_______________________________________________________________________"

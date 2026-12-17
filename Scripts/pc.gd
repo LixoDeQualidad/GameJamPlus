@@ -7,21 +7,19 @@ var ja_interagido := false
 
 var player_perto := false
 var tela_aberta: Node = null
-@onready var dica: Label = $Label
 
-func _ready() -> void:
-	dica.visible = false
+
 
 
 func _on_body_entered(body: Node) -> void:
 	if body.is_in_group("Player"):
 		player_perto = true
-		dica.visible = true
+
 
 func _on_body_exited(body: Node) -> void:
 	if body.is_in_group("Player"):
 		player_perto = false
-		dica.visible = false
+
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("interact") and player_perto and tela_aberta == null:
